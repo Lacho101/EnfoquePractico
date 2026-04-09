@@ -1,0 +1,21 @@
+{
+  "sicar_to_odoo_productos": {
+    "CLAVE_SICAR": "Referencia interna",
+    "DESCRIPCION_SICAR": "Nombre",
+    "LINEA_O_FAMILIA": "Categoría del producto",
+    "PRECIO_1": "Precio de venta",
+    "COSTO_ACTUAL": "Costo",
+    "CODIGO_BARRAS": "Código de barras",
+    "MARCA_SICAR": "Marca",
+    "CLAVE_SAT": "Categoría de UNSPSC"
+  },
+  "valores_por_defecto": {
+    "Venta": 1,
+    "Compra": 1,
+    "Disponible en punto de venta": 1,
+    "Tipo de producto": "Bienes",
+    "Política de facturación": "Cantidad entregada",
+    "Rastrear inventario": 1,
+    "Seguimiento": "Por cantidad"
+  }
+}
